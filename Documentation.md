@@ -85,3 +85,4 @@ OK. If you want all the commands with arguments up-to-date, type `help` in Snabb
 | `mv <file> <tofile>` | Move (or rename) a file or a dir to another dir
 | `mk [-d] <file>`     | Create a file/dir
 | `rm <file>`          | Remove a file
+| `calc <expression>`  | Calculate a mathematical expression
